@@ -1,8 +1,8 @@
 [tools]
 fd = "latest"
-java = "21"
+java = "25"
 maven = "latest"
-node = "latest"
+node = "23"
 npm = "latest"
 ripgrep = "latest"
 copilot = "latest"
