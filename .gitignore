@@ -3,3 +3,4 @@
 # the Dotfiles git history as a nested repo (broken gitlink) again.
 /alacritty/.config/alacritty/themes/
 /fish/.config/fish/fish_variables
+*.kdl.bak

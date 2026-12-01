@@ -10,6 +10,10 @@ zoxide init fish | source
 # initialize mise
 mise activate fish | source
 
+# Default editor
+set -gx EDITOR nvim
+set -gx VISUAL nvim
+
 # Aliases
 # Replace ls with eza
 alias ls='eza -al --color=always --group-directories-first --icons' # preferred listing
@@ -21,12 +25,3 @@ alias tree='eza -aT --color=always --group-directories-first --icons' # tree lis
 
 alias d-stop='docker stop $(docker ps -q)'
 alias tunnel-startup="docker compose -f /home/themis/Coding/Tools/utility-tunnel/docker-compose-tunnel.yml up -d"
-
-if status is-interactive
-    # skip in kitty: it has its own native tabs/splits, so auto-launching
-    # zellij there would just wrap one multiplexer inside another
-    if not set -q ZELLIJ; and not set -q KITTY_WINDOW_ID
-        zellij
-        exit
-    end
-end

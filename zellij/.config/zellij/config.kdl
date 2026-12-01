@@ -565,7 +565,7 @@ focus_follows_mouse true
 terminal {
     font_size 14
     startup_mode "maximized"
-    opacity 0.9
+    opacity 0.95
     blur true
     middle_click_paste false
 }
