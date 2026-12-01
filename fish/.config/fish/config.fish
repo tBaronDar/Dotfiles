@@ -17,6 +17,10 @@ mise activate fish | source
 # Set up fzf key bindings
 fzf --fish | source
 
+# Default editor
+set -gx EDITOR nvim
+set -gx VISUAL nvim
+
 # Aliases
 # Replace ls with eza
 alias ls='eza -al --color=always --group-directories-first --icons' # preferred listing

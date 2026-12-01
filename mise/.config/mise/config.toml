@@ -1,6 +1,6 @@
 [tools]
 fd = "latest"
-java = "25"
+java = "21"
 maven = "latest"
 node = "23"
 npm = "latest"
