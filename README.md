@@ -35,3 +35,28 @@ Ghostty
 - Features: splits/tabs, Kitty-graphics-protocol compatibility (so tools built for kitty's image protocol work), ligatures, shell integration (cursor shape per mode, working-directory tracking, marking prompts so you can jump between them), and supports the same custom GLSL shader post-processing Alacritty added (CRT/glow effects etc.).
 - Config: simple key = value text file, deliberately smaller surface than kitty's.
 - Why people pick it: want kitty-like built-in features but with native OS look/feel and less config tuning to get there.
+
+## Neovim
+
+### Debugging (DAP)
+
+Set a breakpoint with `<leader>db`, then `<leader>dc` opens a picker of everything that can be
+debugged for the current filetype (e.g. jdtls's `Launch <MainClass>`, `Attach - Remote`) and starts it.
+The dap-ui panels open automatically and close when the session ends.
+
+| key                        | what                                                |
+| -------------------------- | --------------------------------------------------- |
+| `<leader>db`               | toggle breakpoint (`<leader>dB` = conditional)      |
+| `<leader>dc`               | start (picker) / continue                           |
+| `<leader>dd`               | pick a debug config from any language               |
+| `<leader>dO` / `di` / `do` | step over / into / out                              |
+| `<leader>dC`               | run to cursor                                       |
+| `<leader>de`               | eval expression under cursor / selection            |
+| `<leader>du`               | toggle dap-ui                                       |
+| `<leader>dl`               | rerun last session                                  |
+| `<leader>dt`               | terminate                                           |
+| `<leader>tt` / `tr`        | (java) run test class / nearest test (via debugger) |
+
+**Adding a language**: add an entry to `langs` in `nvim/.config/nvim/lua/plugins/dap.lua`
+(`configs` = extra picker entries, `on_config` = rewrite a config before it starts), and install its
+debug adapter via Mason or the matching LazyVim `lang.*` extra.
