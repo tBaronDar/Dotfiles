@@ -9,3 +9,6 @@ CLAUDE.md
 .playwright-mcp/
 
 **/.claude/settings.local.json
+
+*.llm.md
+migration/
