@@ -1,6 +1,7 @@
 [user]
 	name = Themis Darelis
 	email = tdarelis@deloitte.gr
+	signingkey = /Users/tdarelis/.ssh/id_ed25519_signing.pub
 [core]
 	editor = nvim
 	excludesfile = ~/.gitignore_global
@@ -17,3 +18,7 @@
   pl = pull
   sw = switch
   lg = log --oneline --graph --all --decorate
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
